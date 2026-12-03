@@ -1832,5 +1832,21 @@
     "trivia"
    ]
   }
+ ],
+ "stories": [
+  {
+   "date": "2026-12-04",
+   "time": "12:37",
+   "id": "story-gratis-ronde",
+   "video_url": "https://onlinequizzes.nl/video/story-gratis-ronde.mp4",
+   "highlight": "Gratis ronde"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "12:37",
+   "id": "story-gratis-ronde",
+   "video_url": "https://onlinequizzes.nl/video/story-gratis-ronde.mp4",
+   "highlight": "Gratis ronde"
+  }
  ]
 }
